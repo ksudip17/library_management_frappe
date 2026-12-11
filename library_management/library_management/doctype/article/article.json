@@ -51,10 +51,11 @@
    "label": "ISBN"
   },
   {
+   "default": "Available",
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Issued\nAvailable"
+   "options": "Available\nIssued"
   },
   {
    "fieldname": "column_break_2zzi",
@@ -69,7 +70,7 @@
  "image_field": "image",
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-10 16:51:03.615400",
+ "modified": "2026-12-11 10:25:30.777489",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Article",
