@@ -1,0 +1,30 @@
+{% extends "templates/web.html" %}
+
+{% block title %}{{ _("Articles") }}{% endblock %}
+
+{% block page_content %}
+<h1>{{ _("Articles") }}</h1>
+
+{% if articles %}
+<table class="table">
+  <thead>
+    <tr>
+      <th>{{ _("Title") }}</th>
+      <th>{{ _("Author") }}</th>
+      <th>{{ _("Status") }}</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for a in articles %}
+    <tr>
+      <td>{{ a.name }}</td>
+      <td>{{ a.author or "" }}</td>
+      <td>{{ a.status or "" }}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p>{{ _("No articles yet.") }}</p>
+{% endif %}
+{% endblock %}
