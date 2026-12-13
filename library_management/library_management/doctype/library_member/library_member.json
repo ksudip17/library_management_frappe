@@ -1,5 +1,11 @@
 {
- "actions": [],
+ "actions": [
+  {
+   "action": "library_management.api.execute_function",
+   "action_type": "Server Action",
+   "label": "Say Hello"
+  }
+ ],
  "allow_rename": 1,
  "creation": "2026-12-11 07:21:15.207105",
  "doctype": "DocType",
@@ -51,7 +57,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-12-11 07:23:14.347224",
+ "modified": "2026-12-13 13:18:09.837680",
  "modified_by": "Administrator",
  "module": "Library Management",
  "name": "Library Member",
