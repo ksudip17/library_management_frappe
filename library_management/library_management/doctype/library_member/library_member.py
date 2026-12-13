@@ -7,10 +7,14 @@ from frappe.model.document import Document
 
 class LibraryMember(Document):
     def before_save(self):
+        self.first_name = (self.first_name or "").strip()
+        self.last_name = (self.last_name or "").strip()
         self.full_name = self.get_full_name()
 
     def get_full_name(self):
-        return f"{self.first_name} {self.last_name or ''}".strip()
+        # join only the parts that are not empty
+        parts = [(self.first_name or "").strip(), (self.last_name or "").strip()]
+        return " ".join(p for p in parts if p)
 
     def get_active_membership(self):
         """Return the name of an active, submitted membership, or None."""
